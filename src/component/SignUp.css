@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.signup-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1rem;
+  background-color: #f4f7ff;
+}
+
+.signup-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.signup-logo {
+  margin-bottom: 1rem;
+}
+
+.signup-header h1 {
+  font-size: 1.5rem;
+  color: #333;
+  max-width: 300px;
+  line-height: 1.4;
+}
+
+.signup-form {
+  width: 100%;
+  max-width: 400px;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #4361EE;
+}
+
+.phone-input {
+  display: flex;
+  align-items: center;
+}
+
+.country-code {
+  display: flex;
+  align-items: center;
+  margin-right: 0.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 0.5rem;
+  background-color: #f9f9f9;
+}
+
+.country-code img {
+  width: 24px;
+  height: 16px;
+  margin-right: 0.5rem;
+  border-radius: 4px;
+}
+
+.country-code span {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.phone-input input {
+  flex-grow: 1;
+}
+
+.password-input {
+  margin-bottom: 2rem;
+}
+
+.password-requirements {
+  background-color: #f4f7ff;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.password-requirements p {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.password-requirements ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.error-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.error-item::before {
+  content: '✖';
+  color: #ff4d4d;
+  margin-right: 0.5rem;
+  font-size: 0.7rem;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.checkbox-group input {
+  width: auto;
+  margin-right: 0.75rem;
+}
+
+.checkbox-group label {
+  font-size: 0.8rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+.create-account-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #4361EE;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.create-account-btn:disabled {
+  background-color: #a0b4f0;
+  cursor: not-allowed;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.login-link a {
+  color: #4361EE;
+  text-decoration: none;
+  margin-left: 0.25rem;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 480px) {
+  .signup-container {
+    padding: 0.5rem;
+  }
+
+  .signup-header h1 {
+    font-size: 1.2rem;
+    max-width: 250px;
+  }
+
+  .signup-form {
+    padding: 1rem;
+    max-width: 100%;
+  }
+
+  .form-group input,
+  .create-account-btn {
+    padding: 0.6rem;
+    font-size: 0.9rem;
+  }
+
+  .checkbox-group label {
+    font-size: 0.7rem;
+  }
+
+  .password-requirements {
+    font-size: 0.7rem;
+    padding: 0.75rem;
+  }
+}
